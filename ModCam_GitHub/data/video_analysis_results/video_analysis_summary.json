@@ -1,0 +1,382 @@
+{
+  "per_video": [
+    {
+      "video": "akın70.MOV",
+      "participant": "P1",
+      "distance": "70cm",
+      "resolution": "1080x1920",
+      "fps": 29.71,
+      "total_frames": 659,
+      "duration_s": 22.18,
+      "baseline_fullframe_det_pct": 100.0,
+      "adaptive_det_pct": 100.0,
+      "frontal_pose_pct": 100.0,
+      "detect_modes": {
+        "full": 1,
+        "tracked": 658
+      },
+      "mean_face_w_px": 227.2,
+      "mean_face_h_px": 273.2,
+      "mean_det_ms": 9.75,
+      "mean_onnx_ms": 6.42,
+      "mean_total_ms": 23.46,
+      "effective_fps": 42.6,
+      "windows_n": 4,
+      "mean_tension": 0.147,
+      "mean_iris": 0.45,
+      "std_iris": 0.017,
+      "rppg_valid_win_n": 3,
+      "rppg_mean_bpm": 76.1,
+      "rppg_median_bpm": 71.0,
+      "rppg_phys_pct": 91.9,
+      "emotions_uncal": {
+        "Uzuntu": 3,
+        "Mutluluk": 1
+      },
+      "emotions_cal": {
+        "Notr": 3,
+        "Mutluluk": 1
+      },
+      "decisions_uncal": {
+        "Negatif (Uzuntu)": 3,
+        "Bastirilmis Stres / Heyecan": 1
+      },
+      "decisions_cal": {
+        "Sakin / Notr": 3,
+        "Bastirilmis Stres / Heyecan": 1
+      },
+      "smiles": {
+        "Yok": 3,
+        "Sosyal": 1
+      }
+    },
+    {
+      "video": "akın1.5.MOV",
+      "participant": "P1",
+      "distance": "1.5-2m",
+      "resolution": "1080x1920",
+      "fps": 29.99,
+      "total_frames": 512,
+      "duration_s": 17.07,
+      "baseline_fullframe_det_pct": 0.0,
+      "adaptive_det_pct": 100.0,
+      "frontal_pose_pct": 100.0,
+      "detect_modes": {
+        "haar": 1,
+        "tracked": 511
+      },
+      "mean_face_w_px": 114.2,
+      "mean_face_h_px": 132.3,
+      "mean_det_ms": 14.67,
+      "mean_onnx_ms": 7.94,
+      "mean_total_ms": 32.81,
+      "effective_fps": 30.5,
+      "windows_n": 3,
+      "mean_tension": 0.126,
+      "mean_iris": 0.444,
+      "std_iris": 0.024,
+      "rppg_valid_win_n": 2,
+      "rppg_mean_bpm": 63.5,
+      "rppg_median_bpm": 61.0,
+      "rppg_phys_pct": 100.0,
+      "emotions_uncal": {
+        "Uzuntu": 1,
+        "Mutluluk": 2
+      },
+      "emotions_cal": {
+        "Notr": 1,
+        "Mutluluk": 2
+      },
+      "decisions_uncal": {
+        "Negatif (Uzuntu)": 1,
+        "Maskeli / Gergin": 1,
+        "Sakin / Notr": 1
+      },
+      "decisions_cal": {
+        "Sakin / Notr": 3
+      },
+      "smiles": {
+        "Yok": 1,
+        "Sosyal": 2
+      }
+    },
+    {
+      "video": "eymen70.MOV",
+      "participant": "P2",
+      "distance": "70cm",
+      "resolution": "1080x1920",
+      "fps": 29.97,
+      "total_frames": 779,
+      "duration_s": 25.99,
+      "baseline_fullframe_det_pct": 100.0,
+      "adaptive_det_pct": 100.0,
+      "frontal_pose_pct": 100.0,
+      "detect_modes": {
+        "full": 1,
+        "tracked": 778
+      },
+      "mean_face_w_px": 264.3,
+      "mean_face_h_px": 292.5,
+      "mean_det_ms": 14.5,
+      "mean_onnx_ms": 8.34,
+      "mean_total_ms": 33.75,
+      "effective_fps": 29.6,
+      "windows_n": 5,
+      "mean_tension": 0.166,
+      "mean_iris": 0.464,
+      "std_iris": 0.012,
+      "rppg_valid_win_n": 4,
+      "rppg_mean_bpm": 66.4,
+      "rppg_median_bpm": 57.0,
+      "rppg_phys_pct": 88.5,
+      "emotions_uncal": {
+        "Uzuntu": 1,
+        "Notr": 2,
+        "Mutluluk": 2
+      },
+      "emotions_cal": {
+        "Notr": 3,
+        "Mutluluk": 2
+      },
+      "decisions_uncal": {
+        "Negatif (Uzuntu)": 1,
+        "Maskeli / Gergin": 3,
+        "Bastirilmis Stres / Heyecan": 1
+      },
+      "decisions_cal": {
+        "Sakin / Notr": 4,
+        "Bastirilmis Stres / Heyecan": 1
+      },
+      "smiles": {
+        "Yok": 3,
+        "Sosyal": 2
+      }
+    },
+    {
+      "video": "eymen1.5.MOV",
+      "participant": "P2",
+      "distance": "1.5-2m",
+      "resolution": "1080x1920",
+      "fps": 30.02,
+      "total_frames": 689,
+      "duration_s": 22.96,
+      "baseline_fullframe_det_pct": 0.0,
+      "adaptive_det_pct": 100.0,
+      "frontal_pose_pct": 100.0,
+      "detect_modes": {
+        "haar": 1,
+        "tracked": 688
+      },
+      "mean_face_w_px": 112.8,
+      "mean_face_h_px": 121.8,
+      "mean_det_ms": 12.32,
+      "mean_onnx_ms": 8.06,
+      "mean_total_ms": 30.11,
+      "effective_fps": 33.2,
+      "windows_n": 4,
+      "mean_tension": 0.145,
+      "mean_iris": 0.465,
+      "std_iris": 0.007,
+      "rppg_valid_win_n": 3,
+      "rppg_mean_bpm": 66.7,
+      "rppg_median_bpm": 64.0,
+      "rppg_phys_pct": 100.0,
+      "emotions_uncal": {
+        "Notr": 2,
+        "Mutluluk": 2
+      },
+      "emotions_cal": {
+        "Notr": 2,
+        "Mutluluk": 2
+      },
+      "decisions_uncal": {
+        "Maskeli / Gergin": 4
+      },
+      "decisions_cal": {
+        "Sakin / Notr": 4
+      },
+      "smiles": {
+        "Yok": 2,
+        "Sosyal": 2
+      }
+    },
+    {
+      "video": "tugrul70.MOV",
+      "participant": "P3",
+      "distance": "70cm",
+      "resolution": "1080x1920",
+      "fps": 29.98,
+      "total_frames": 1200,
+      "duration_s": 40.03,
+      "baseline_fullframe_det_pct": 92.5,
+      "adaptive_det_pct": 98.6,
+      "frontal_pose_pct": 89.8,
+      "detect_modes": {
+        "haar": 1,
+        "tracked": 1182,
+        "none": 17
+      },
+      "mean_face_w_px": 325.0,
+      "mean_face_h_px": 386.4,
+      "mean_det_ms": 17.14,
+      "mean_onnx_ms": 8.86,
+      "mean_total_ms": 35.87,
+      "effective_fps": 27.9,
+      "windows_n": 7,
+      "mean_tension": 0.183,
+      "mean_iris": 0.456,
+      "std_iris": 0.011,
+      "rppg_valid_win_n": 7,
+      "rppg_mean_bpm": 61.8,
+      "rppg_median_bpm": 59.0,
+      "rppg_phys_pct": 100.0,
+      "emotions_uncal": {
+        "Kucumseme": 1,
+        "Uzuntu": 3,
+        "Mutluluk": 3
+      },
+      "emotions_cal": {
+        "Notr": 4,
+        "Mutluluk": 3
+      },
+      "decisions_uncal": {
+        "Sakin / Notr": 1,
+        "Negatif (Uzuntu)": 3,
+        "Maskeli / Gergin": 3
+      },
+      "decisions_cal": {
+        "Sakin / Notr": 7
+      },
+      "smiles": {
+        "Yok": 4,
+        "Sosyal": 3
+      }
+    },
+    {
+      "video": "tugrul 1.5.MOV",
+      "participant": "P3",
+      "distance": "1.5-2m",
+      "resolution": "1080x1920",
+      "fps": 29.97,
+      "total_frames": 929,
+      "duration_s": 30.99,
+      "baseline_fullframe_det_pct": 60.2,
+      "adaptive_det_pct": 98.4,
+      "frontal_pose_pct": 97.7,
+      "detect_modes": {
+        "full": 2,
+        "tracked": 912,
+        "none": 15
+      },
+      "mean_face_w_px": 167.2,
+      "mean_face_h_px": 197.1,
+      "mean_det_ms": 14.26,
+      "mean_onnx_ms": 7.99,
+      "mean_total_ms": 31.57,
+      "effective_fps": 31.7,
+      "windows_n": 6,
+      "mean_tension": 0.205,
+      "mean_iris": 0.46,
+      "std_iris": 0.016,
+      "rppg_valid_win_n": 5,
+      "rppg_mean_bpm": 64.8,
+      "rppg_median_bpm": 52.0,
+      "rppg_phys_pct": 93.1,
+      "emotions_uncal": {
+        "Saskinlik": 1,
+        "Uzuntu": 3,
+        "Mutluluk": 2
+      },
+      "emotions_cal": {
+        "Notr": 4,
+        "Mutluluk": 2
+      },
+      "decisions_uncal": {
+        "Sakin / Notr": 1,
+        "Negatif (Uzuntu)": 3,
+        "Maskeli / Gergin": 2
+      },
+      "decisions_cal": {
+        "Sakin / Notr": 6
+      },
+      "smiles": {
+        "Yok": 4,
+        "Sosyal": 2
+      }
+    }
+  ],
+  "distance_groups": {
+    "70cm": {
+      "distance": "70cm",
+      "videos_n": 3,
+      "total_frames": 2638,
+      "total_duration_s": 88.2,
+      "baseline_det_mean_pct": 97.5,
+      "adaptive_det_weighted_pct": 99.4,
+      "mean_face_w_px": 272.2,
+      "mean_total_ms": 31.03,
+      "mean_effective_fps": 33.4,
+      "windows_n": 16,
+      "rppg_win_valid_pct": 87.5,
+      "rppg_win_mean_bpm": 64.5,
+      "iris_mean": 0.459,
+      "iris_std": 0.009,
+      "tension_mean": 0.169,
+      "emotions_uncal": {
+        "Uzuntu": 7,
+        "Mutluluk": 6,
+        "Notr": 2,
+        "Kucumseme": 1
+      },
+      "emotions_cal": {
+        "Notr": 10,
+        "Mutluluk": 6
+      },
+      "decisions_uncal": {
+        "Negatif (Uzuntu)": 7,
+        "Bastirilmis Stres / Heyecan": 2,
+        "Maskeli / Gergin": 6,
+        "Sakin / Notr": 1
+      },
+      "decisions_cal": {
+        "Sakin / Notr": 14,
+        "Bastirilmis Stres / Heyecan": 2
+      }
+    },
+    "1.5-2m": {
+      "distance": "1.5-2m",
+      "videos_n": 3,
+      "total_frames": 2130,
+      "total_duration_s": 71.02,
+      "baseline_det_mean_pct": 20.1,
+      "adaptive_det_weighted_pct": 99.3,
+      "mean_face_w_px": 131.4,
+      "mean_total_ms": 31.5,
+      "mean_effective_fps": 31.8,
+      "windows_n": 13,
+      "rppg_win_valid_pct": 76.9,
+      "rppg_win_mean_bpm": 62.2,
+      "iris_mean": 0.451,
+      "iris_std": 0.028,
+      "tension_mean": 0.166,
+      "emotions_uncal": {
+        "Uzuntu": 4,
+        "Mutluluk": 6,
+        "Notr": 2,
+        "Saskinlik": 1
+      },
+      "emotions_cal": {
+        "Notr": 7,
+        "Mutluluk": 6
+      },
+      "decisions_uncal": {
+        "Negatif (Uzuntu)": 4,
+        "Maskeli / Gergin": 7,
+        "Sakin / Notr": 2
+      },
+      "decisions_cal": {
+        "Sakin / Notr": 13
+      }
+    }
+  }
+}

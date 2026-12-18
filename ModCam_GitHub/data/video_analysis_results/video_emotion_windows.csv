@@ -1,0 +1,30 @@
+Katilimci,Mesafe,Video,Zaman_sn,BaskinDuygu,BaskinDuygu_Kalibreli,Gulus,Gerginlik,Nabiz_BPM,Iris_Orani,Yuz_Genislik_px,Tespit_Modu,Karar,Karar_Kalibreli
+P1,70cm,akın70.MOV,4.71,Uzuntu,Notr,Yok,0.156,Olculuyor,0.447,227.5,tracked,Negatif (Uzuntu),Sakin / Notr
+P1,70cm,akın70.MOV,9.73,Uzuntu,Notr,Yok,0.153,67,0.452,227.9,tracked,Negatif (Uzuntu),Sakin / Notr
+P1,70cm,akın70.MOV,14.74,Uzuntu,Notr,Yok,0.14,71,0.454,228.9,tracked,Negatif (Uzuntu),Sakin / Notr
+P1,70cm,akın70.MOV,19.76,Mutluluk,Mutluluk,Sosyal,0.137,91,0.458,225.1,tracked,Bastirilmis Stres / Heyecan,Bastirilmis Stres / Heyecan
+P1,1.5-2m,akın1.5.MOV,4.7,Uzuntu,Notr,Yok,0.17,Olculuyor,0.453,113.4,tracked,Negatif (Uzuntu),Sakin / Notr
+P1,1.5-2m,akın1.5.MOV,9.7,Mutluluk,Mutluluk,Sosyal,0.123,82,0.367,114.7,tracked,Maskeli / Gergin,Sakin / Notr
+P1,1.5-2m,akın1.5.MOV,14.71,Mutluluk,Mutluluk,Sosyal,0.061,59,0.441,114.6,tracked,Sakin / Notr,Sakin / Notr
+P2,70cm,eymen70.MOV,4.7,Uzuntu,Notr,Yok,0.136,Olculuyor,0.462,258.7,tracked,Negatif (Uzuntu),Sakin / Notr
+P2,70cm,eymen70.MOV,9.71,Notr,Notr,Yok,0.138,51,0.459,262.1,tracked,Maskeli / Gergin,Sakin / Notr
+P2,70cm,eymen70.MOV,14.71,Notr,Notr,Yok,0.138,106,0.454,261.7,tracked,Bastirilmis Stres / Heyecan,Bastirilmis Stres / Heyecan
+P2,70cm,eymen70.MOV,19.72,Mutluluk,Mutluluk,Sosyal,0.211,58,0.476,269.0,tracked,Maskeli / Gergin,Sakin / Notr
+P2,70cm,eymen70.MOV,24.72,Mutluluk,Mutluluk,Sosyal,0.23,56,0.48,269.3,tracked,Maskeli / Gergin,Sakin / Notr
+P2,1.5-2m,eymen1.5.MOV,4.73,Notr,Notr,Yok,0.12,Olculuyor,0.462,113.6,tracked,Maskeli / Gergin,Sakin / Notr
+P2,1.5-2m,eymen1.5.MOV,9.76,Notr,Notr,Yok,0.128,62,0.458,112.7,tracked,Maskeli / Gergin,Sakin / Notr
+P2,1.5-2m,eymen1.5.MOV,14.79,Mutluluk,Mutluluk,Sosyal,0.159,58,0.417,110.4,tracked,Maskeli / Gergin,Sakin / Notr
+P2,1.5-2m,eymen1.5.MOV,19.82,Mutluluk,Mutluluk,Sosyal,0.183,76,0.468,113.1,tracked,Maskeli / Gergin,Sakin / Notr
+P3,70cm,tugrul70.MOV,7.27,Kucumseme,Notr,Yok,0.239,51,0.456,344.1,tracked,Sakin / Notr,Sakin / Notr
+P3,70cm,tugrul70.MOV,12.28,Uzuntu,Notr,Yok,0.201,52,0.452,346.6,tracked,Negatif (Uzuntu),Sakin / Notr
+P3,70cm,tugrul70.MOV,17.28,Uzuntu,Notr,Yok,0.183,59,0.46,346.5,tracked,Negatif (Uzuntu),Sakin / Notr
+P3,70cm,tugrul70.MOV,22.28,Uzuntu,Notr,Yok,0.17,63,0.452,350.0,tracked,Negatif (Uzuntu),Sakin / Notr
+P3,70cm,tugrul70.MOV,27.29,Mutluluk,Mutluluk,Sosyal,0.165,56,0.461,349.3,tracked,Maskeli / Gergin,Sakin / Notr
+P3,70cm,tugrul70.MOV,32.29,Mutluluk,Mutluluk,Sosyal,0.161,61,0.464,341.2,tracked,Maskeli / Gergin,Sakin / Notr
+P3,70cm,tugrul70.MOV,37.3,Mutluluk,Mutluluk,Sosyal,0.147,61,0.451,340.5,tracked,Maskeli / Gergin,Sakin / Notr
+P3,1.5-2m,tugrul 1.5.MOV,4.8,Saskinlik,Notr,Yok,0.21,Olculuyor,0.458,182.1,tracked,Sakin / Notr,Sakin / Notr
+P3,1.5-2m,tugrul 1.5.MOV,9.81,Uzuntu,Notr,Yok,0.201,51,0.466,160.9,tracked,Negatif (Uzuntu),Sakin / Notr
+P3,1.5-2m,tugrul 1.5.MOV,14.81,Uzuntu,Notr,Yok,0.216,54,0.473,161.5,tracked,Negatif (Uzuntu),Sakin / Notr
+P3,1.5-2m,tugrul 1.5.MOV,19.82,Uzuntu,Notr,Yok,0.201,53,0.466,163.1,tracked,Negatif (Uzuntu),Sakin / Notr
+P3,1.5-2m,tugrul 1.5.MOV,24.82,Mutluluk,Mutluluk,Sosyal,0.199,70,0.466,161.2,tracked,Maskeli / Gergin,Sakin / Notr
+P3,1.5-2m,tugrul 1.5.MOV,29.83,Mutluluk,Mutluluk,Sosyal,0.188,57,0.467,158.6,tracked,Maskeli / Gergin,Sakin / Notr

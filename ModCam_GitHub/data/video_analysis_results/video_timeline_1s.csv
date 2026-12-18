@@ -1,0 +1,162 @@
+Katilimci,Mesafe,Video,Zaman_sn,Yuz_Tespit,Tespit_Modu,Kafa_Duz,Yuz_Genislik_px,Yuz_Yukseklik_px,BaskinDuygu,BaskinDuygu_Olasilik,BaskinDuygu_Kalibreli,Gulus,Gerginlik,Nabiz_BPM,Iris_Orani,Karar,Karar_Kalibreli,P_Ofke,P_Kucumseme,P_Igrenme,P_Korku,P_Mutluluk,P_Notr,P_Uzuntu,P_Saskinlik
+P1,70cm,akın70.MOV,0,1,full,1,228.0,274.5,Uzuntu,0.55,Uzuntu,Yok,0.164,,0.459,Veri toplaniyor...,Veri toplaniyor...,0.013,0.102,0.001,0.0,0.004,0.326,0.55,0.005
+P1,70cm,akın70.MOV,1,1,tracked,1,226.5,269.2,Uzuntu,0.502,Uzuntu,Yok,0.16,,0.454,Veri toplaniyor...,Veri toplaniyor...,0.022,0.169,0.003,0.0,0.007,0.292,0.502,0.005
+P1,70cm,akın70.MOV,2,1,tracked,1,227.3,270.7,Uzuntu,0.52,Uzuntu,Yok,0.162,,0.452,Veri toplaniyor...,Veri toplaniyor...,0.019,0.143,0.002,0.0,0.006,0.306,0.52,0.005
+P1,70cm,akın70.MOV,3,1,tracked,1,227.6,271.5,Uzuntu,0.534,Uzuntu,Yok,0.157,,0.453,Veri toplaniyor...,Veri toplaniyor...,0.015,0.118,0.001,0.0,0.005,0.321,0.534,0.006
+P1,70cm,akın70.MOV,4,1,tracked,1,229.5,272.0,Uzuntu,0.54,Uzuntu,Yok,0.158,,0.444,Veri toplaniyor...,Veri toplaniyor...,0.015,0.111,0.001,0.0,0.005,0.322,0.54,0.006
+P1,70cm,akın70.MOV,5,1,tracked,1,227.4,270.0,Uzuntu,0.545,Notr,Yok,0.156,,0.45,Negatif (Uzuntu),Sakin / Notr,0.014,0.103,0.001,0.0,0.004,0.328,0.545,0.006
+P1,70cm,akın70.MOV,6,1,tracked,1,226.1,269.6,Uzuntu,0.551,Notr,Yok,0.154,74,0.445,Negatif (Uzuntu),Sakin / Notr,0.012,0.092,0.001,0.0,0.004,0.335,0.551,0.005
+P1,70cm,akın70.MOV,7,1,tracked,1,227.1,269.6,Uzuntu,0.541,Notr,Yok,0.155,73,0.446,Negatif (Uzuntu),Sakin / Notr,0.011,0.102,0.001,0.0,0.005,0.335,0.541,0.005
+P1,70cm,akın70.MOV,8,1,tracked,1,227.8,270.7,Uzuntu,0.547,Notr,Yok,0.155,108,0.452,Negatif (Uzuntu),Bastirilmis Stres / Heyecan,0.012,0.096,0.001,0.0,0.005,0.335,0.547,0.005
+P1,70cm,akın70.MOV,9,1,tracked,1,226.5,270.1,Uzuntu,0.558,Notr,Yok,0.153,67,0.451,Negatif (Uzuntu),Sakin / Notr,0.013,0.086,0.001,0.0,0.004,0.333,0.558,0.004
+P1,70cm,akın70.MOV,10,1,tracked,1,228.9,272.5,Uzuntu,0.568,Notr,Yok,0.155,67,0.449,Negatif (Uzuntu),Sakin / Notr,0.016,0.079,0.001,0.0,0.004,0.329,0.568,0.004
+P1,70cm,akın70.MOV,11,1,tracked,1,226.6,271.6,Uzuntu,0.585,Notr,Yok,0.153,66,0.452,Negatif (Uzuntu),Sakin / Notr,0.015,0.062,0.001,0.0,0.003,0.331,0.585,0.004
+P1,70cm,akın70.MOV,12,1,tracked,1,228.5,273.0,Uzuntu,0.609,Notr,Yok,0.149,66,0.451,Negatif (Uzuntu),Sakin / Notr,0.015,0.034,0.0,0.0,0.001,0.336,0.609,0.004
+P1,70cm,akın70.MOV,13,1,tracked,1,227.2,271.2,Uzuntu,0.61,Notr,Yok,0.149,69,0.451,Negatif (Uzuntu),Sakin / Notr,0.015,0.032,0.0,0.0,0.001,0.337,0.61,0.004
+P1,70cm,akın70.MOV,14,1,tracked,1,230.2,275.4,Uzuntu,0.556,Notr,Yok,0.152,71,0.452,Negatif (Uzuntu),Sakin / Notr,0.013,0.089,0.0,0.0,0.022,0.316,0.556,0.004
+P1,70cm,akın70.MOV,15,1,tracked,1,228.4,280.5,Uzuntu,0.435,Mutluluk,Yok,0.135,70,0.463,Negatif (Uzuntu),Sakin / Notr,0.009,0.111,0.0,0.0,0.19,0.251,0.435,0.004
+P1,70cm,akın70.MOV,16,1,tracked,1,227.7,278.6,Mutluluk,0.368,Mutluluk,Sosyal,0.123,90,0.462,Bastirilmis Stres / Heyecan,Bastirilmis Stres / Heyecan,0.007,0.123,0.0,0.0,0.368,0.185,0.312,0.005
+P1,70cm,akın70.MOV,17,1,tracked,1,226.8,279.7,Mutluluk,0.553,Mutluluk,Sosyal,0.114,89,0.437,Bastirilmis Stres / Heyecan,Bastirilmis Stres / Heyecan,0.004,0.126,0.0,0.0,0.553,0.262,0.05,0.004
+P1,70cm,akın70.MOV,18,1,tracked,1,226.3,279.3,Mutluluk,0.754,Mutluluk,Sosyal,0.122,89,0.464,Bastirilmis Stres / Heyecan,Bastirilmis Stres / Heyecan,0.002,0.12,0.0,0.0,0.754,0.105,0.016,0.003
+P1,70cm,akın70.MOV,19,1,tracked,1,226.2,275.7,Mutluluk,0.934,Mutluluk,Sosyal,0.123,90,0.465,Bastirilmis Stres / Heyecan,Bastirilmis Stres / Heyecan,0.0,0.054,0.0,0.0,0.934,0.009,0.0,0.003
+P1,70cm,akın70.MOV,20,1,tracked,1,225.4,275.8,Mutluluk,0.967,Mutluluk,Sosyal,0.141,92,0.459,Bastirilmis Stres / Heyecan,Bastirilmis Stres / Heyecan,0.0,0.026,0.0,0.0,0.967,0.005,0.0,0.002
+P1,70cm,akın70.MOV,21,1,tracked,1,224.7,273.4,Mutluluk,0.989,Mutluluk,Sosyal,0.151,51,0.462,Maskeli / Gergin,Sakin / Notr,0.0,0.009,0.0,0.0,0.989,0.001,0.0,0.001
+P1,70cm,akın70.MOV,22,1,tracked,1,225.8,275.7,Mutluluk,0.998,Mutluluk,Sosyal,0.158,51,0.46,Maskeli / Gergin,Sakin / Notr,0.0,0.002,0.0,0.0,0.998,0.0,0.0,0.0
+P1,1.5-2m,akın1.5.MOV,0,1,haar,1,115.8,132.2,Uzuntu,0.534,Uzuntu,Yok,0.168,,0.453,Veri toplaniyor...,Veri toplaniyor...,0.013,0.075,0.0,0.0,0.013,0.358,0.534,0.007
+P1,1.5-2m,akın1.5.MOV,1,1,tracked,1,114.3,130.9,Uzuntu,0.536,Uzuntu,Yok,0.18,,0.453,Veri toplaniyor...,Veri toplaniyor...,0.028,0.085,0.001,0.0,0.01,0.335,0.536,0.004
+P1,1.5-2m,akın1.5.MOV,2,1,tracked,1,114.2,130.5,Uzuntu,0.533,Uzuntu,Yok,0.179,,0.452,Veri toplaniyor...,Veri toplaniyor...,0.025,0.083,0.001,0.0,0.01,0.343,0.533,0.005
+P1,1.5-2m,akın1.5.MOV,3,1,tracked,1,113.8,130.4,Uzuntu,0.531,Uzuntu,Yok,0.175,,0.451,Veri toplaniyor...,Veri toplaniyor...,0.021,0.082,0.001,0.0,0.009,0.351,0.531,0.006
+P1,1.5-2m,akın1.5.MOV,4,1,tracked,1,113.5,130.2,Uzuntu,0.539,Uzuntu,Yok,0.173,,0.448,Veri toplaniyor...,Veri toplaniyor...,0.021,0.074,0.001,0.0,0.008,0.35,0.539,0.006
+P1,1.5-2m,akın1.5.MOV,5,1,tracked,1,113.7,129.5,Uzuntu,0.543,Notr,Yok,0.171,,0.413,Negatif (Uzuntu),Sakin / Notr,0.021,0.07,0.001,0.0,0.008,0.352,0.543,0.006
+P1,1.5-2m,akın1.5.MOV,6,1,tracked,1,113.6,131.1,Uzuntu,0.545,Notr,Yok,0.166,62,0.448,Negatif (Uzuntu),Sakin / Notr,0.02,0.065,0.0,0.0,0.007,0.355,0.545,0.006
+P1,1.5-2m,akın1.5.MOV,7,1,tracked,1,113.6,130.6,Uzuntu,0.54,Notr,Yok,0.166,62,0.451,Negatif (Uzuntu),Sakin / Notr,0.019,0.072,0.0,0.0,0.01,0.353,0.54,0.006
+P1,1.5-2m,akın1.5.MOV,8,1,tracked,1,112.8,133.9,Uzuntu,0.444,Notr,Yok,0.155,79,0.457,Negatif (Uzuntu),Sakin / Notr,0.016,0.1,0.0,0.0,0.147,0.287,0.444,0.005
+P1,1.5-2m,akın1.5.MOV,9,1,tracked,1,114.6,131.8,Uzuntu,0.333,Mutluluk,Yok,0.136,81,0.355,Negatif (Uzuntu),Sakin / Notr,0.012,0.112,0.001,0.0,0.317,0.219,0.333,0.005
+P1,1.5-2m,akın1.5.MOV,10,1,tracked,1,114.7,133.4,Mutluluk,0.448,Mutluluk,Sosyal,0.115,82,0.448,Sakin / Notr,Sakin / Notr,0.009,0.148,0.006,0.0,0.448,0.335,0.047,0.007
+P1,1.5-2m,akın1.5.MOV,11,1,tracked,1,113.8,133.1,Mutluluk,0.576,Mutluluk,Sosyal,0.095,51,0.451,Sakin / Notr,Sakin / Notr,0.005,0.186,0.009,0.0,0.576,0.189,0.027,0.008
+P1,1.5-2m,akın1.5.MOV,12,1,tracked,1,114.0,132.8,Mutluluk,0.72,Mutluluk,Sosyal,0.072,51,0.451,Sakin / Notr,Sakin / Notr,0.003,0.203,0.01,0.0,0.72,0.043,0.012,0.009
+P1,1.5-2m,akın1.5.MOV,13,1,tracked,1,114.4,134.4,Mutluluk,0.733,Mutluluk,Sosyal,0.063,51,0.451,Sakin / Notr,Sakin / Notr,0.003,0.195,0.011,0.0,0.733,0.034,0.013,0.011
+P1,1.5-2m,akın1.5.MOV,14,1,tracked,1,114.7,134.6,Mutluluk,0.686,Mutluluk,Sosyal,0.06,53,0.451,Sakin / Notr,Sakin / Notr,0.003,0.229,0.012,0.0,0.686,0.041,0.016,0.012
+P1,1.5-2m,akın1.5.MOV,15,1,tracked,1,115.1,134.1,Mutluluk,0.665,Mutluluk,Sosyal,0.06,61,0.45,Sakin / Notr,Sakin / Notr,0.004,0.241,0.011,0.0,0.665,0.051,0.016,0.013
+P1,1.5-2m,akın1.5.MOV,16,1,tracked,1,114.3,133.1,Mutluluk,0.618,Mutluluk,Sosyal,0.058,61,0.444,Sakin / Notr,Sakin / Notr,0.005,0.256,0.014,0.0,0.618,0.07,0.022,0.015
+P1,1.5-2m,akın1.5.MOV,17,1,tracked,1,114.7,133.7,Mutluluk,0.564,Mutluluk,Sosyal,0.058,61,0.446,Sakin / Notr,Sakin / Notr,0.007,0.282,0.017,0.0,0.564,0.089,0.023,0.017
+P2,70cm,eymen70.MOV,0,1,full,1,367.7,407.9,Notr,0.76,Notr,Yok,0.135,,0.457,Veri toplaniyor...,Veri toplaniyor...,0.003,0.084,0.0,0.0,0.007,0.76,0.142,0.003
+P2,70cm,eymen70.MOV,1,1,tracked,1,271.5,297.7,Uzuntu,0.582,Uzuntu,Yok,0.15,,0.459,Veri toplaniyor...,Veri toplaniyor...,0.007,0.098,0.001,0.0,0.006,0.301,0.582,0.004
+P2,70cm,eymen70.MOV,2,1,tracked,1,251.6,280.7,Uzuntu,0.594,Uzuntu,Yok,0.138,,0.457,Veri toplaniyor...,Veri toplaniyor...,0.008,0.088,0.001,0.0,0.005,0.3,0.594,0.004
+P2,70cm,eymen70.MOV,3,1,tracked,1,252.9,285.1,Uzuntu,0.602,Uzuntu,Yok,0.135,,0.456,Veri toplaniyor...,Veri toplaniyor...,0.007,0.07,0.001,0.0,0.004,0.313,0.602,0.004
+P2,70cm,eymen70.MOV,4,1,tracked,1,257.1,290.8,Uzuntu,0.605,Uzuntu,Yok,0.134,,0.459,Veri toplaniyor...,Veri toplaniyor...,0.006,0.059,0.0,0.0,0.003,0.323,0.605,0.004
+P2,70cm,eymen70.MOV,5,1,tracked,1,258.9,293.9,Uzuntu,0.605,Notr,Yok,0.137,,0.464,Negatif (Uzuntu),Sakin / Notr,0.006,0.052,0.0,0.0,0.003,0.33,0.605,0.003
+P2,70cm,eymen70.MOV,6,1,tracked,1,257.4,290.8,Notr,0.758,Notr,Yok,0.135,51,0.459,Maskeli / Gergin,Sakin / Notr,0.005,0.038,0.0,0.0,0.002,0.758,0.193,0.003
+P2,70cm,eymen70.MOV,7,1,tracked,1,260.3,291.1,Notr,0.788,Notr,Yok,0.138,51,0.456,Maskeli / Gergin,Sakin / Notr,0.005,0.029,0.0,0.0,0.001,0.788,0.174,0.003
+P2,70cm,eymen70.MOV,8,1,tracked,1,260.9,291.0,Notr,0.801,Notr,Yok,0.139,51,0.454,Maskeli / Gergin,Sakin / Notr,0.005,0.031,0.0,0.0,0.002,0.801,0.159,0.002
+P2,70cm,eymen70.MOV,9,1,tracked,1,261.0,292.7,Notr,0.803,Notr,Yok,0.139,51,0.455,Maskeli / Gergin,Sakin / Notr,0.005,0.035,0.0,0.0,0.002,0.803,0.153,0.002
+P2,70cm,eymen70.MOV,10,1,tracked,1,263.0,294.1,Notr,0.798,Notr,Yok,0.137,51,0.46,Maskeli / Gergin,Sakin / Notr,0.006,0.041,0.0,0.0,0.002,0.798,0.151,0.002
+P2,70cm,eymen70.MOV,11,1,tracked,1,259.2,294.0,Notr,0.796,Notr,Yok,0.134,51,0.462,Maskeli / Gergin,Sakin / Notr,0.006,0.044,0.0,0.0,0.002,0.796,0.15,0.002
+P2,70cm,eymen70.MOV,12,1,tracked,1,259.2,292.9,Notr,0.789,Notr,Yok,0.131,70,0.459,Maskeli / Gergin,Sakin / Notr,0.006,0.047,0.0,0.0,0.002,0.789,0.154,0.002
+P2,70cm,eymen70.MOV,13,1,tracked,1,258.2,295.9,Notr,0.78,Notr,Yok,0.132,110,0.464,Bastirilmis Stres / Heyecan,Bastirilmis Stres / Heyecan,0.007,0.046,0.0,0.0,0.002,0.78,0.163,0.002
+P2,70cm,eymen70.MOV,14,1,tracked,1,260.3,297.5,Notr,0.776,Notr,Yok,0.134,108,0.464,Bastirilmis Stres / Heyecan,Bastirilmis Stres / Heyecan,0.007,0.044,0.0,0.0,0.002,0.776,0.168,0.002
+P2,70cm,eymen70.MOV,15,1,tracked,1,268.8,305.6,Notr,0.745,Notr,Yok,0.145,105,0.462,Bastirilmis Stres / Heyecan,Bastirilmis Stres / Heyecan,0.009,0.042,0.0,0.0,0.002,0.745,0.199,0.002
+P2,70cm,eymen70.MOV,16,1,tracked,1,246.3,266.6,Notr,0.628,Notr,Yok,0.159,102,0.466,Bastirilmis Stres / Heyecan,Bastirilmis Stres / Heyecan,0.009,0.122,0.0,0.0,0.067,0.628,0.17,0.004
+P2,70cm,eymen70.MOV,17,1,tracked,1,274.5,292.7,Notr,0.483,Mutluluk,Yok,0.167,56,0.47,Maskeli / Gergin,Sakin / Notr,0.007,0.172,0.001,0.0,0.19,0.483,0.141,0.006
+P2,70cm,eymen70.MOV,18,1,tracked,1,269.2,292.5,Mutluluk,0.314,Mutluluk,Sosyal,0.185,56,0.48,Maskeli / Gergin,Sakin / Notr,0.006,0.222,0.001,0.0,0.314,0.155,0.295,0.006
+P2,70cm,eymen70.MOV,19,1,tracked,1,267.8,287.7,Mutluluk,0.43,Mutluluk,Sosyal,0.202,57,0.473,Maskeli / Gergin,Sakin / Notr,0.004,0.278,0.001,0.0,0.43,0.207,0.072,0.008
+P2,70cm,eymen70.MOV,20,1,tracked,1,268.2,290.2,Mutluluk,0.553,Mutluluk,Sosyal,0.211,59,0.474,Maskeli / Gergin,Sakin / Notr,0.001,0.324,0.001,0.0,0.553,0.101,0.01,0.009
+P2,70cm,eymen70.MOV,21,1,tracked,1,265.6,286.4,Mutluluk,0.615,Mutluluk,Sosyal,0.22,59,0.472,Maskeli / Gergin,Sakin / Notr,0.001,0.293,0.001,0.0,0.615,0.077,0.006,0.008
+P2,70cm,eymen70.MOV,22,1,tracked,1,266.7,286.2,Mutluluk,0.607,Mutluluk,Sosyal,0.233,59,0.468,Maskeli / Gergin,Sakin / Notr,0.0,0.294,0.0,0.0,0.607,0.087,0.003,0.008
+P2,70cm,eymen70.MOV,23,1,tracked,1,265.4,280.4,Mutluluk,0.601,Mutluluk,Sosyal,0.233,58,0.479,Maskeli / Gergin,Sakin / Notr,0.0,0.297,0.0,0.0,0.601,0.088,0.005,0.008
+P2,70cm,eymen70.MOV,24,1,tracked,1,266.2,288.3,Mutluluk,0.604,Mutluluk,Sosyal,0.234,57,0.473,Maskeli / Gergin,Sakin / Notr,0.0,0.29,0.0,0.0,0.604,0.09,0.006,0.009
+P2,70cm,eymen70.MOV,25,1,tracked,1,269.4,289.6,Mutluluk,0.595,Mutluluk,Sosyal,0.226,54,0.481,Maskeli / Gergin,Sakin / Notr,0.0,0.291,0.0,0.0,0.595,0.096,0.006,0.011
+P2,1.5-2m,eymen1.5.MOV,0,1,haar,1,113.7,122.1,Notr,0.562,Notr,Yok,0.098,,0.457,Veri toplaniyor...,Veri toplaniyor...,0.008,0.072,0.0,0.001,0.003,0.562,0.349,0.004
+P2,1.5-2m,eymen1.5.MOV,1,1,tracked,1,113.4,122.7,Uzuntu,0.613,Uzuntu,Yok,0.117,,0.463,Veri toplaniyor...,Veri toplaniyor...,0.008,0.072,0.0,0.0,0.003,0.301,0.613,0.003
+P2,1.5-2m,eymen1.5.MOV,2,1,tracked,1,113.5,123.1,Uzuntu,0.601,Uzuntu,Yok,0.116,,0.453,Veri toplaniyor...,Veri toplaniyor...,0.007,0.076,0.0,0.0,0.004,0.309,0.601,0.003
+P2,1.5-2m,eymen1.5.MOV,3,1,tracked,1,113.5,124.1,Uzuntu,0.594,Uzuntu,Yok,0.119,,0.46,Veri toplaniyor...,Veri toplaniyor...,0.007,0.075,0.0,0.0,0.003,0.316,0.594,0.003
+P2,1.5-2m,eymen1.5.MOV,4,1,tracked,1,114.1,124.2,Notr,0.71,Notr,Yok,0.119,,0.46,Veri toplaniyor...,Veri toplaniyor...,0.007,0.076,0.0,0.0,0.003,0.71,0.2,0.003
+P2,1.5-2m,eymen1.5.MOV,5,1,tracked,1,113.5,123.0,Notr,0.717,Notr,Yok,0.121,,0.463,Maskeli / Gergin,Sakin / Notr,0.008,0.077,0.0,0.0,0.003,0.717,0.193,0.002
+P2,1.5-2m,eymen1.5.MOV,6,1,tracked,1,114.0,124.1,Notr,0.732,Notr,Yok,0.124,51,0.461,Maskeli / Gergin,Sakin / Notr,0.009,0.079,0.0,0.0,0.003,0.732,0.174,0.002
+P2,1.5-2m,eymen1.5.MOV,7,1,tracked,1,113.3,123.2,Notr,0.74,Notr,Yok,0.126,56,0.459,Maskeli / Gergin,Sakin / Notr,0.009,0.077,0.0,0.0,0.003,0.74,0.168,0.002
+P2,1.5-2m,eymen1.5.MOV,8,1,tracked,1,112.3,122.2,Notr,0.73,Notr,Yok,0.127,57,0.458,Maskeli / Gergin,Sakin / Notr,0.01,0.077,0.0,0.0,0.003,0.73,0.177,0.002
+P2,1.5-2m,eymen1.5.MOV,9,1,tracked,1,112.8,123.0,Notr,0.722,Notr,Yok,0.129,58,0.458,Maskeli / Gergin,Sakin / Notr,0.011,0.075,0.0,0.0,0.003,0.722,0.187,0.002
+P2,1.5-2m,eymen1.5.MOV,10,1,tracked,1,112.6,123.5,Notr,0.714,Notr,Yok,0.127,63,0.459,Maskeli / Gergin,Sakin / Notr,0.011,0.073,0.0,0.0,0.003,0.714,0.196,0.002
+P2,1.5-2m,eymen1.5.MOV,11,1,tracked,1,113.5,124.2,Notr,0.709,Notr,Yok,0.124,64,0.459,Maskeli / Gergin,Sakin / Notr,0.011,0.07,0.0,0.0,0.003,0.709,0.205,0.002
+P2,1.5-2m,eymen1.5.MOV,12,1,tracked,1,111.4,118.4,Notr,0.691,Notr,Yok,0.128,64,0.413,Maskeli / Gergin,Sakin / Notr,0.011,0.09,0.0,0.0,0.006,0.691,0.199,0.002
+P2,1.5-2m,eymen1.5.MOV,13,1,tracked,1,112.5,120.9,Notr,0.571,Notr,Yok,0.138,64,0.477,Maskeli / Gergin,Sakin / Notr,0.008,0.153,0.001,0.0,0.105,0.571,0.158,0.004
+P2,1.5-2m,eymen1.5.MOV,14,1,tracked,1,110.4,121.3,Notr,0.448,Mutluluk,Sosyal,0.151,59,0.482,Maskeli / Gergin,Sakin / Notr,0.006,0.201,0.001,0.0,0.225,0.448,0.114,0.004
+P2,1.5-2m,eymen1.5.MOV,15,1,tracked,1,112.8,117.9,Mutluluk,0.326,Mutluluk,Sosyal,0.161,73,0.471,Maskeli / Gergin,Sakin / Notr,0.004,0.271,0.001,0.0,0.326,0.319,0.074,0.004
+P2,1.5-2m,eymen1.5.MOV,16,1,tracked,1,112.5,120.0,Mutluluk,0.422,Mutluluk,Sosyal,0.174,73,0.469,Maskeli / Gergin,Sakin / Notr,0.002,0.347,0.001,0.0,0.422,0.186,0.036,0.004
+P2,1.5-2m,eymen1.5.MOV,17,1,tracked,1,113.4,120.9,Mutluluk,0.521,Mutluluk,Sosyal,0.184,74,0.467,Maskeli / Gergin,Sakin / Notr,0.001,0.399,0.001,0.0,0.521,0.065,0.008,0.005
+P2,1.5-2m,eymen1.5.MOV,18,1,tracked,1,113.2,120.6,Mutluluk,0.512,Mutluluk,Sosyal,0.184,75,0.47,Maskeli / Gergin,Sakin / Notr,0.001,0.409,0.001,0.0,0.512,0.066,0.007,0.004
+P2,1.5-2m,eymen1.5.MOV,19,1,tracked,1,113.5,121.0,Mutluluk,0.487,Mutluluk,Sosyal,0.18,75,0.465,Maskeli / Gergin,Sakin / Notr,0.001,0.431,0.001,0.0,0.487,0.07,0.006,0.005
+P2,1.5-2m,eymen1.5.MOV,20,1,tracked,1,113.5,120.5,Mutluluk,0.486,Mutluluk,Sosyal,0.185,76,0.471,Maskeli / Gergin,Sakin / Notr,0.0,0.428,0.0,0.0,0.486,0.076,0.005,0.005
+P2,1.5-2m,eymen1.5.MOV,21,1,tracked,1,111.9,119.6,Mutluluk,0.47,Mutluluk,Sosyal,0.18,74,0.471,Maskeli / Gergin,Sakin / Notr,0.001,0.432,0.0,0.0,0.47,0.086,0.006,0.005
+P2,1.5-2m,eymen1.5.MOV,22,1,tracked,1,111.9,120.5,Mutluluk,0.448,Mutluluk,Sosyal,0.175,72,0.466,Maskeli / Gergin,Sakin / Notr,0.001,0.447,0.0,0.0,0.448,0.092,0.007,0.004
+P3,70cm,tugrul70.MOV,0,1,haar,0,147.5,178.4,Yok,0.0,Yok,Yok,0.145,,0.42,Veri toplaniyor...,Veri toplaniyor...,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+P3,70cm,tugrul70.MOV,1,1,tracked,0,139.2,167.1,Yok,0.0,Yok,Yok,0.165,,0.437,Veri toplaniyor...,Veri toplaniyor...,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+P3,70cm,tugrul70.MOV,2,1,tracked,0,145.7,170.0,Yok,0.0,Yok,Yok,0.192,,0.441,Veri toplaniyor...,Veri toplaniyor...,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+P3,70cm,tugrul70.MOV,3,1,tracked,1,192.8,228.5,Uzuntu,0.292,Uzuntu,Yok,0.229,,0.45,Veri toplaniyor...,Veri toplaniyor...,0.038,0.241,0.002,0.01,0.056,0.235,0.292,0.126
+P3,70cm,tugrul70.MOV,4,1,tracked,1,266.4,308.4,Kucumseme,0.302,Kucumseme,Yok,0.219,,0.46,Veri toplaniyor...,Veri toplaniyor...,0.019,0.302,0.004,0.002,0.278,0.289,0.004,0.101
+P3,70cm,tugrul70.MOV,5,1,tracked,0,259.8,307.8,Kucumseme,0.321,Kucumseme,Yok,0.223,,0.409,Veri toplaniyor...,Veri toplaniyor...,0.015,0.321,0.003,0.002,0.3,0.247,0.003,0.108
+P3,70cm,tugrul70.MOV,6,1,tracked,1,322.8,372.5,Kucumseme,0.293,Kucumseme,Yok,0.243,51,0.449,Veri toplaniyor...,Veri toplaniyor...,0.013,0.293,0.003,0.003,0.236,0.151,0.187,0.114
+P3,70cm,tugrul70.MOV,7,1,tracked,1,347.3,419.7,Kucumseme,0.305,Kucumseme,Yok,0.25,51,0.452,Veri toplaniyor...,Veri toplaniyor...,0.01,0.305,0.002,0.002,0.229,0.166,0.205,0.082
+P3,70cm,tugrul70.MOV,8,1,tracked,1,344.9,414.9,Kucumseme,0.318,Notr,Yok,0.218,51,0.449,Sakin / Notr,Sakin / Notr,0.006,0.318,0.001,0.001,0.198,0.157,0.194,0.124
+P3,70cm,tugrul70.MOV,9,1,tracked,1,346.2,406.0,Kucumseme,0.368,Notr,Yok,0.224,66,0.463,Sakin / Notr,Bastirilmis Stres / Heyecan,0.003,0.368,0.0,0.001,0.145,0.169,0.208,0.106
+P3,70cm,tugrul70.MOV,10,1,tracked,1,348.0,411.0,Kucumseme,0.307,Notr,Yok,0.22,51,0.462,Veri toplaniyor...,Veri toplaniyor...,0.004,0.307,0.0,0.001,0.102,0.225,0.277,0.085
+P3,70cm,tugrul70.MOV,11,1,tracked,1,350.1,412.8,Uzuntu,0.317,Notr,Yok,0.207,51,0.458,Negatif (Uzuntu),Sakin / Notr,0.006,0.269,0.0,0.0,0.088,0.256,0.317,0.064
+P3,70cm,tugrul70.MOV,12,1,tracked,1,348.4,409.7,Uzuntu,0.369,Notr,Yok,0.196,51,0.46,Negatif (Uzuntu),Sakin / Notr,0.009,0.217,0.0,0.0,0.046,0.297,0.369,0.062
+P3,70cm,tugrul70.MOV,13,1,tracked,1,348.9,409.3,Uzuntu,0.434,Notr,Yok,0.204,56,0.46,Negatif (Uzuntu),Sakin / Notr,0.012,0.163,0.0,0.0,0.031,0.348,0.434,0.012
+P3,70cm,tugrul70.MOV,14,1,tracked,1,345.9,411.3,Uzuntu,0.495,Notr,Yok,0.198,57,0.461,Negatif (Uzuntu),Sakin / Notr,0.013,0.076,0.0,0.0,0.011,0.397,0.495,0.008
+P3,70cm,tugrul70.MOV,15,1,tracked,1,342.1,402.0,Uzuntu,0.502,Notr,Yok,0.19,58,0.455,Negatif (Uzuntu),Sakin / Notr,0.014,0.069,0.0,0.0,0.007,0.402,0.502,0.005
+P3,70cm,tugrul70.MOV,16,1,tracked,1,346.8,411.2,Uzuntu,0.502,Notr,Yok,0.186,59,0.456,Negatif (Uzuntu),Sakin / Notr,0.013,0.069,0.0,0.0,0.008,0.403,0.502,0.005
+P3,70cm,tugrul70.MOV,17,1,tracked,1,346.3,412.7,Uzuntu,0.503,Notr,Yok,0.183,59,0.46,Negatif (Uzuntu),Sakin / Notr,0.012,0.068,0.0,0.0,0.008,0.404,0.503,0.006
+P3,70cm,tugrul70.MOV,18,1,tracked,1,348.3,409.7,Uzuntu,0.502,Notr,Yok,0.182,59,0.458,Negatif (Uzuntu),Sakin / Notr,0.013,0.068,0.0,0.0,0.008,0.404,0.502,0.006
+P3,70cm,tugrul70.MOV,19,1,tracked,1,349.0,410.7,Uzuntu,0.502,Notr,Yok,0.179,58,0.453,Negatif (Uzuntu),Sakin / Notr,0.014,0.068,0.0,0.0,0.007,0.403,0.502,0.006
+P3,70cm,tugrul70.MOV,20,1,tracked,1,350.7,416.1,Uzuntu,0.5,Notr,Yok,0.177,59,0.458,Negatif (Uzuntu),Sakin / Notr,0.014,0.071,0.0,0.0,0.007,0.402,0.5,0.005
+P3,70cm,tugrul70.MOV,21,1,tracked,1,346.7,416.6,Uzuntu,0.501,Notr,Yok,0.173,60,0.455,Negatif (Uzuntu),Sakin / Notr,0.014,0.071,0.0,0.0,0.007,0.402,0.501,0.005
+P3,70cm,tugrul70.MOV,22,1,tracked,1,350.4,414.3,Uzuntu,0.5,Notr,Yok,0.17,63,0.455,Negatif (Uzuntu),Sakin / Notr,0.014,0.073,0.0,0.0,0.007,0.401,0.5,0.005
+P3,70cm,tugrul70.MOV,23,1,tracked,1,350.2,412.4,Uzuntu,0.5,Notr,Yok,0.168,64,0.451,Negatif (Uzuntu),Bastirilmis Stres / Heyecan,0.014,0.073,0.0,0.0,0.008,0.401,0.5,0.005
+P3,70cm,tugrul70.MOV,24,1,tracked,1,348.0,415.2,Uzuntu,0.503,Notr,Yok,0.167,64,0.456,Negatif (Uzuntu),Bastirilmis Stres / Heyecan,0.013,0.069,0.0,0.0,0.007,0.403,0.503,0.004
+P3,70cm,tugrul70.MOV,25,1,tracked,1,349.9,417.3,Uzuntu,0.495,Notr,Yok,0.168,63,0.462,Negatif (Uzuntu),Sakin / Notr,0.013,0.071,0.0,0.0,0.022,0.396,0.495,0.004
+P3,70cm,tugrul70.MOV,26,1,tracked,1,350.2,419.8,Uzuntu,0.394,Notr,Yok,0.161,60,0.462,Negatif (Uzuntu),Sakin / Notr,0.01,0.065,0.0,0.0,0.211,0.315,0.394,0.004
+P3,70cm,tugrul70.MOV,27,1,tracked,1,349.7,405.3,Mutluluk,0.389,Notr,Sosyal,0.164,56,0.461,Maskeli / Gergin,Sakin / Notr,0.007,0.07,0.0,0.0,0.389,0.236,0.294,0.004
+P3,70cm,tugrul70.MOV,28,1,tracked,1,358.1,418.3,Mutluluk,0.572,Mutluluk,Sosyal,0.172,57,0.471,Maskeli / Gergin,Sakin / Notr,0.005,0.071,0.0,0.0,0.572,0.345,0.004,0.003
+P3,70cm,tugrul70.MOV,29,1,tracked,1,340.2,412.8,Mutluluk,0.726,Mutluluk,Sosyal,0.177,98,0.465,Bastirilmis Stres / Heyecan,Bastirilmis Stres / Heyecan,0.002,0.103,0.0,0.0,0.726,0.164,0.002,0.003
+P3,70cm,tugrul70.MOV,30,1,tracked,1,342.8,410.3,Mutluluk,0.866,Mutluluk,Sosyal,0.166,99,0.459,Bastirilmis Stres / Heyecan,Bastirilmis Stres / Heyecan,0.0,0.101,0.0,0.0,0.866,0.011,0.0,0.023
+P3,70cm,tugrul70.MOV,31,1,tracked,1,348.6,414.1,Mutluluk,0.825,Mutluluk,Sosyal,0.174,101,0.46,Bastirilmis Stres / Heyecan,Bastirilmis Stres / Heyecan,0.0,0.127,0.0,0.0,0.825,0.014,0.0,0.034
+P3,70cm,tugrul70.MOV,32,1,tracked,1,340.0,410.2,Mutluluk,0.836,Mutluluk,Sosyal,0.163,61,0.465,Maskeli / Gergin,Sakin / Notr,0.0,0.113,0.0,0.0,0.836,0.014,0.0,0.037
+P3,70cm,tugrul70.MOV,33,1,tracked,1,342.8,418.6,Mutluluk,0.834,Mutluluk,Sosyal,0.149,59,0.446,Maskeli / Gergin,Sakin / Notr,0.0,0.1,0.001,0.0,0.834,0.016,0.0,0.048
+P3,70cm,tugrul70.MOV,34,1,tracked,1,342.3,403.9,Mutluluk,0.763,Mutluluk,Sosyal,0.136,59,0.451,Maskeli / Gergin,Sakin / Notr,0.0,0.124,0.001,0.0,0.763,0.029,0.0,0.081
+P3,70cm,tugrul70.MOV,35,1,tracked,1,349.7,405.1,Mutluluk,0.717,Mutluluk,Sosyal,0.146,60,0.462,Maskeli / Gergin,Sakin / Notr,0.0,0.166,0.001,0.0,0.717,0.034,0.0,0.082
+P3,70cm,tugrul70.MOV,36,1,tracked,1,350.4,414.0,Mutluluk,0.71,Mutluluk,Sosyal,0.143,61,0.465,Maskeli / Gergin,Sakin / Notr,0.0,0.182,0.001,0.0,0.71,0.034,0.0,0.072
+P3,70cm,tugrul70.MOV,37,1,tracked,1,343.2,413.0,Mutluluk,0.703,Mutluluk,Sosyal,0.149,61,0.46,Maskeli / Gergin,Sakin / Notr,0.0,0.193,0.001,0.0,0.703,0.034,0.0,0.069
+P3,70cm,tugrul70.MOV,38,1,tracked,1,341.5,403.3,Mutluluk,0.676,Mutluluk,Sosyal,0.145,59,0.457,Maskeli / Gergin,Sakin / Notr,0.0,0.219,0.0,0.0,0.676,0.037,0.0,0.066
+P3,70cm,tugrul70.MOV,39,1,tracked,1,344.7,410.7,Mutluluk,0.658,Mutluluk,Sosyal,0.15,58,0.457,Maskeli / Gergin,Sakin / Notr,0.0,0.275,0.0,0.0,0.658,0.031,0.0,0.036
+P3,1.5-2m,tugrul 1.5.MOV,0,1,full,0,248.8,279.0,Yok,0.0,Yok,Yok,0.172,,0.43,Veri toplaniyor...,Veri toplaniyor...,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+P3,1.5-2m,tugrul 1.5.MOV,1,1,tracked,1,171.0,182.3,Uzuntu,0.426,Uzuntu,Yok,0.247,,0.387,Veri toplaniyor...,Veri toplaniyor...,0.055,0.066,0.001,0.02,0.028,0.312,0.426,0.092
+P3,1.5-2m,tugrul 1.5.MOV,2,1,tracked,1,173.4,197.5,Uzuntu,0.345,Uzuntu,Yok,0.238,,0.421,Veri toplaniyor...,Veri toplaniyor...,0.064,0.142,0.012,0.017,0.073,0.243,0.345,0.105
+P3,1.5-2m,tugrul 1.5.MOV,3,1,tracked,1,188.4,209.7,Uzuntu,0.298,Uzuntu,Yok,0.23,,0.435,Veri toplaniyor...,Veri toplaniyor...,0.066,0.13,0.009,0.046,0.055,0.217,0.298,0.178
+P3,1.5-2m,tugrul 1.5.MOV,4,1,tracked,1,199.8,225.7,Saskinlik,0.284,Saskinlik,Yok,0.212,,0.426,Veri toplaniyor...,Veri toplaniyor...,0.054,0.097,0.007,0.123,0.041,0.166,0.228,0.284
+P3,1.5-2m,tugrul 1.5.MOV,5,1,tracked,1,174.1,205.4,Saskinlik,0.308,Notr,Yok,0.209,,0.475,Sakin / Notr,Sakin / Notr,0.052,0.084,0.006,0.146,0.036,0.157,0.212,0.308
+P3,1.5-2m,tugrul 1.5.MOV,6,1,tracked,1,162.1,186.8,Saskinlik,0.316,Notr,Yok,0.202,51,0.458,Sakin / Notr,Sakin / Notr,0.051,0.07,0.005,0.219,0.029,0.288,0.022,0.316
+P3,1.5-2m,tugrul 1.5.MOV,7,1,tracked,1,165.9,196.0,Saskinlik,0.323,Notr,Yok,0.198,51,0.46,Sakin / Notr,Sakin / Notr,0.059,0.047,0.003,0.239,0.011,0.295,0.023,0.323
+P3,1.5-2m,tugrul 1.5.MOV,8,1,tracked,1,162.3,196.7,Saskinlik,0.291,Notr,Yok,0.195,51,0.46,Sakin / Notr,Sakin / Notr,0.064,0.04,0.002,0.233,0.006,0.15,0.213,0.291
+P3,1.5-2m,tugrul 1.5.MOV,9,1,tracked,1,163.2,192.9,Uzuntu,0.279,Notr,Yok,0.203,51,0.463,Negatif (Uzuntu),Sakin / Notr,0.078,0.049,0.002,0.181,0.006,0.197,0.279,0.207
+P3,1.5-2m,tugrul 1.5.MOV,10,1,tracked,1,162.4,194.4,Uzuntu,0.317,Notr,Yok,0.201,51,0.464,Negatif (Uzuntu),Sakin / Notr,0.085,0.052,0.002,0.156,0.003,0.221,0.317,0.162
+P3,1.5-2m,tugrul 1.5.MOV,11,1,tracked,1,164.0,193.9,Uzuntu,0.361,Notr,Yok,0.198,51,0.465,Negatif (Uzuntu),Sakin / Notr,0.092,0.061,0.003,0.083,0.004,0.255,0.361,0.141
+P3,1.5-2m,tugrul 1.5.MOV,12,1,tracked,1,163.0,194.5,Uzuntu,0.37,Notr,Yok,0.199,51,0.46,Negatif (Uzuntu),Sakin / Notr,0.086,0.058,0.002,0.077,0.004,0.262,0.37,0.14
+P3,1.5-2m,tugrul 1.5.MOV,13,1,tracked,1,162.5,194.8,Uzuntu,0.375,Notr,Yok,0.204,51,0.463,Negatif (Uzuntu),Sakin / Notr,0.084,0.057,0.002,0.078,0.004,0.264,0.375,0.136
+P3,1.5-2m,tugrul 1.5.MOV,14,1,tracked,1,162.5,194.9,Uzuntu,0.372,Notr,Yok,0.211,52,0.463,Negatif (Uzuntu),Sakin / Notr,0.086,0.058,0.002,0.082,0.004,0.26,0.372,0.136
+P3,1.5-2m,tugrul 1.5.MOV,15,1,tracked,1,161.3,194.7,Uzuntu,0.382,Notr,Yok,0.218,55,0.46,Negatif (Uzuntu),Sakin / Notr,0.088,0.056,0.002,0.077,0.004,0.264,0.382,0.127
+P3,1.5-2m,tugrul 1.5.MOV,16,1,tracked,1,161.5,195.6,Uzuntu,0.387,Notr,Yok,0.221,108,0.461,Negatif (Uzuntu),Bastirilmis Stres / Heyecan,0.092,0.056,0.002,0.072,0.003,0.266,0.387,0.12
+P3,1.5-2m,tugrul 1.5.MOV,17,1,tracked,1,163.3,197.4,Uzuntu,0.391,Notr,Yok,0.218,79,0.453,Negatif (Uzuntu),Sakin / Notr,0.095,0.054,0.002,0.068,0.003,0.268,0.391,0.118
+P3,1.5-2m,tugrul 1.5.MOV,18,1,tracked,1,162.1,198.0,Uzuntu,0.393,Notr,Yok,0.214,80,0.463,Negatif (Uzuntu),Sakin / Notr,0.091,0.051,0.002,0.065,0.003,0.272,0.393,0.124
+P3,1.5-2m,tugrul 1.5.MOV,19,1,tracked,1,162.4,194.0,Uzuntu,0.392,Notr,Yok,0.205,56,0.462,Negatif (Uzuntu),Sakin / Notr,0.085,0.049,0.002,0.064,0.003,0.273,0.392,0.133
+P3,1.5-2m,tugrul 1.5.MOV,20,1,tracked,1,164.8,192.9,Uzuntu,0.376,Notr,Yok,0.2,53,0.468,Negatif (Uzuntu),Sakin / Notr,0.079,0.061,0.001,0.058,0.02,0.266,0.376,0.138
+P3,1.5-2m,tugrul 1.5.MOV,21,1,tracked,1,166.7,193.3,Uzuntu,0.325,Notr,Yok,0.202,51,0.461,Negatif (Uzuntu),Sakin / Notr,0.062,0.086,0.001,0.055,0.073,0.234,0.325,0.163
+P3,1.5-2m,tugrul 1.5.MOV,22,1,tracked,1,168.7,198.9,Uzuntu,0.271,Notr,Yok,0.2,51,0.477,Negatif (Uzuntu),Sakin / Notr,0.047,0.114,0.001,0.048,0.127,0.199,0.271,0.194
+P3,1.5-2m,tugrul 1.5.MOV,23,1,tracked,1,164.5,190.9,Saskinlik,0.221,Notr,Sosyal,0.198,51,0.473,Maskeli / Gergin,Sakin / Notr,0.037,0.139,0.001,0.045,0.175,0.163,0.22,0.221
+P3,1.5-2m,tugrul 1.5.MOV,24,1,tracked,1,165.7,195.2,Mutluluk,0.251,Mutluluk,Sosyal,0.197,51,0.464,Maskeli / Gergin,Sakin / Notr,0.024,0.178,0.001,0.033,0.251,0.128,0.169,0.218
+P3,1.5-2m,tugrul 1.5.MOV,25,1,tracked,1,159.7,194.2,Mutluluk,0.28,Mutluluk,Sosyal,0.198,70,0.466,Maskeli / Gergin,Sakin / Notr,0.015,0.197,0.001,0.03,0.28,0.242,0.008,0.226
+P3,1.5-2m,tugrul 1.5.MOV,26,1,tracked,1,160.9,192.3,Mutluluk,0.269,Mutluluk,Sosyal,0.189,91,0.469,Bastirilmis Stres / Heyecan,Bastirilmis Stres / Heyecan,0.015,0.201,0.001,0.029,0.269,0.258,0.009,0.217
+P3,1.5-2m,tugrul 1.5.MOV,27,1,tracked,1,164.2,193.4,Mutluluk,0.25,Mutluluk,Sosyal,0.189,92,0.459,Bastirilmis Stres / Heyecan,Bastirilmis Stres / Heyecan,0.018,0.198,0.001,0.028,0.25,0.138,0.179,0.189
+P3,1.5-2m,tugrul 1.5.MOV,28,1,tracked,1,164.6,190.0,Mutluluk,0.22,Mutluluk,Sosyal,0.191,93,0.464,Bastirilmis Stres / Heyecan,Bastirilmis Stres / Heyecan,0.022,0.191,0.001,0.033,0.22,0.155,0.202,0.176
+P3,1.5-2m,tugrul 1.5.MOV,29,1,tracked,1,160.8,187.9,Mutluluk,0.213,Mutluluk,Sosyal,0.189,95,0.476,Bastirilmis Stres / Heyecan,Bastirilmis Stres / Heyecan,0.023,0.188,0.001,0.033,0.213,0.155,0.202,0.184
+P3,1.5-2m,tugrul 1.5.MOV,30,1,tracked,1,159.2,188.9,Mutluluk,0.216,Mutluluk,Sosyal,0.189,57,0.47,Maskeli / Gergin,Sakin / Notr,0.022,0.195,0.001,0.031,0.216,0.151,0.196,0.188
